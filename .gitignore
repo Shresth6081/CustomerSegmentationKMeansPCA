@@ -1,0 +1,21 @@
+# Datasets
+# Excluded as per assignment instructions to avoid redistributing datasets
+*.csv
+Mall_Customers.csv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.dbs
